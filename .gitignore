@@ -27,3 +27,6 @@ yarn-error.log*
 !.dev.vars.example
 !.env.example
 /.astro/
+
+.cloudflare/
+node_modules/
